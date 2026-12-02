@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tried by Nik</title>
+<meta name="description" content="Try what Nik tried. Everything you've seen on my socials, all in one place.">
+<meta property="og:title" content="Tried by Nik">
+<meta property="og:description" content="Try what Nik tried. Everything you've seen on my socials, all in one place.">
+<meta property="og:url" content="https://niktriesthings.com/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://niktriesthings.com/images/site/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tried by Nik: try what Nik tried.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/site/favicon.png">
+<link rel="apple-touch-icon" href="images/site/apple-touch-icon.png">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#e4f2c2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<!--BODY-START-->
+<header class="masthead">
+  <div class="wrap">
+    <img class="avatar" src="images/site/nik.jpg" alt="Nik" width="96" height="96">
+    <p class="eyebrow">niktriesthings.com</p>
+    <h1 class="wordmark">Tried <span class="by">by</span> Nik</h1>
+    <p class="tagline" id="tagline">Try what Nik tried.</p>
+    <p class="intro" id="intro">Everything you've seen on my socials, all in one place.</p>
+    <nav class="socials" id="socials" aria-label="Nik on social media"></nav>
+  </div>
+</header>
+
+<div class="tools">
+  <div class="wrap">
+    <label class="search" for="q">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Find something I’ve tried…" autocomplete="off" aria-label="Search products">
+    </label>
+    <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <div class="preview-banner" id="preview-banner" hidden></div>
+
+    <div id="collections"></div>
+
+    <section id="staples" hidden aria-labelledby="staples-title">
+      <div class="section-head">
+        <h2 id="staples-title">Nik’s Staples</h2>
+        <p>The things I use on repeat.</p>
+      </div>
+      <div class="shelf" id="staples-list"></div>
+    </section>
+
+    <section aria-labelledby="list-title">
+      <div class="section-head">
+        <h2 id="list-title">Everything I’ve tried</h2>
+        <span class="count" id="list-count"></span>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="footline" id="footline">Just sharing, not selling. No affiliate links.</p>
+  </div>
+</footer>
+
+<dialog class="review" id="review" aria-labelledby="review-title">
+  <div class="review-head">
+    <h2 id="review-title">My review</h2>
+    <button type="button" class="review-close" aria-label="Close">×</button>
+  </div>
+  <div id="review-body"></div>
+  <div class="review-foot" id="review-link"></div>
+</dialog>
+<dialog class="sheet" id="detail" aria-label="Product details">
+  <button type="button" class="detail-close" aria-label="Close">×</button>
+  <div id="detail-body"></div>
+</dialog>
+<!--BODY-END-->
+<script src="assets/app.js"></script>
+</body>
+</html>

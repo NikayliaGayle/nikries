@@ -1,0 +1,1669 @@
+{
+  "site": {
+    "name": "Tried by Nik",
+    "tagline": "Try what Nik tried.",
+    "description": "Everything you've seen on my socials, all in one place.",
+    "domain": "niktriesthings.com",
+    "instagram": "https://www.instagram.com/niktriesthings/",
+    "tiktok": "https://www.tiktok.com/@nikaylia_",
+    "footer": "Just sharing, not selling. No affiliate links."
+  },
+  "categories": [
+    {
+      "id": "makeup",
+      "label": "Makeup"
+    },
+    {
+      "id": "skincare",
+      "label": "Skincare"
+    },
+    {
+      "id": "hair-wigs",
+      "label": "Hair & Wigs"
+    },
+    {
+      "id": "fashion-accessories",
+      "label": "Fashion & Accessories"
+    },
+    {
+      "id": "tech-gadgets",
+      "label": "Tech & Gadgets"
+    },
+    {
+      "id": "beauty-personal-care",
+      "label": "Beauty & Personal Care"
+    },
+    {
+      "id": "food-experiences",
+      "label": "Food & Experiences"
+    }
+  ],
+  "collections": [
+    {
+      "id": "black-friday-haul",
+      "label": "Black Friday haul",
+      "blurb": "Everything from my Black Friday haul video.",
+      "order": [
+        "lululemon-daydrift-bomber",
+        "tank-air-system-tank",
+        "danessa-myricks-blurring-balm-powder-tinted",
+        "tatcha-water-cream",
+        "skims-wireless-form-push-up-plunge-bra",
+        "tatcha-matcha-foam-cleanse",
+        "olaplex-no-7",
+        "olaplex-no-6",
+        "rosemary-mint-scalp-oil",
+        "skims-fits-everybody-t-shirt-bra",
+        "tatcha-the-essence",
+        "tatcha-indigo-overnight-repair"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "sensationnel-zelena-wig",
+      "link": "zelena-wig",
+      "status": "published",
+      "name": "Cloud9 What Lace Wig, Zelena",
+      "brand": "Sensationnel",
+      "category": "hair-wigs",
+      "description": "Beginner friendly. I was able to get the lace looking decent, and it doesn't tangle much.",
+      "variation": "Flamboyage Sand",
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/sensationnel-zelena-wig/main.jpg",
+          "alt": "Nik wearing the Sensationnel Zelena wig in Flamboyage Sand"
+        }
+      ],
+      "imageShape": "portrait",
+      "links": [
+        {
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/dp/B08T1WPMM9"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/reel/Ddhg0cxThGQ/",
+      "tags": [
+        "wig",
+        "sensationnel",
+        "zelena",
+        "lace front",
+        "synthetic",
+        "flamboyage sand",
+        "cloud9"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the Amazon link is the Flamboyage Sand Zelena you bought"
+      ]
+    },
+    {
+      "id": "cinema-secrets-brush-cleaner",
+      "link": "brush-cleaner",
+      "status": "published",
+      "name": "Professional Makeup Brush Cleaner",
+      "brand": "Cinema Secrets",
+      "category": "makeup",
+      "description": "Quick-drying makeup brush cleaner. Brushes dry within minutes, making it perfect for switching between eyeshadow colours.",
+      "variation": null,
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/cinema-secrets-brush-cleaner/main.jpg",
+          "alt": "Cinema Secrets Professional Makeup Brush Cleaner",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/makeup-brush-cleaner-P390961"
+        },
+        {
+          "retailer": "Ulta",
+          "url": "https://www.ulta.com/p/original-makeup-brush-cleaner-pimprod2054226"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/reel/DgQFYiARwN5/",
+      "tags": [
+        "brush cleaner",
+        "brushes",
+        "makeup tools",
+        "quick dry",
+        "eyeshadow"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "good-hair-factory-raw-bundles",
+      "link": "raw-hair-bundles",
+      "status": "published",
+      "name": "Raw Hair Bundles",
+      "brand": "Good Hair Factory",
+      "category": "hair-wigs",
+      "description": "My go-to source for raw hair bundles. Really good quality hair at affordable prices. I've personally tried their straight, curly and wavy hair.",
+      "variation": null,
+      "content": null,
+      "details": [
+        {
+          "label": "Hair type",
+          "value": "Raw hair"
+        },
+        {
+          "label": "Textures I've tried",
+          "value": "Straight, curly, wavy"
+        },
+        {
+          "label": "Repeat customer",
+          "value": "Yes"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/good-hair-factory-raw-bundles/straight.jpg",
+          "alt": "Nik wearing Good Hair Factory straight raw hair",
+          "label": "Straight"
+        },
+        {
+          "src": "images/products/good-hair-factory-raw-bundles/curly.jpg",
+          "alt": "Nik wearing Good Hair Factory curly raw hair",
+          "label": "Curly"
+        },
+        {
+          "src": "images/products/good-hair-factory-raw-bundles/wavy.jpg",
+          "alt": "Nik wearing Good Hair Factory wavy raw hair",
+          "label": "Wavy"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Good Hair Factory",
+          "label": "Website",
+          "url": "https://goodhairfactory.com/"
+        },
+        {
+          "retailer": "Instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/goodhairfactory_amy/"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": "+86 182 5320 2551",
+      "reviewUrl": null,
+      "tags": [
+        "hair",
+        "bundles",
+        "raw hair",
+        "straight",
+        "curly",
+        "wavy",
+        "extensions",
+        "sew in"
+      ],
+      "staple": true,
+      "disclosure": null,
+      "needs": [],
+      "shopLabel": "Find them on",
+      "imageShape": "portrait"
+    },
+    {
+      "id": "at-home-waxing-kit",
+      "link": "wax-strips",
+      "status": "published",
+      "name": "Cold Wax Strips",
+      "brand": "Veet",
+      "category": "beauty-personal-care",
+      "description": null,
+      "variation": "Legs & Body",
+      "content": "Trying armpit waxing for the first time",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/at-home-waxing-kit/main.jpg",
+          "alt": "Veet Ready-to-Use Wax Strip Kit, Legs & Body",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/dp/B01M0JSYD6"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/reel/DffDeaXBi8a/",
+      "tags": [
+        "waxing",
+        "wax strips",
+        "hair removal",
+        "armpit",
+        "veet",
+        "legs",
+        "body"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the Amazon link: I picked the regular (not Sensitive) Legs & Body strips"
+      ]
+    },
+    {
+      "id": "danessa-myricks-blurring-balm-powder-tinted",
+      "link": "balm-powder-tinted",
+      "status": "published",
+      "name": "Yummy Skin Blurring Balm Powder",
+      "brand": "Danessa Myricks Beauty",
+      "category": "makeup",
+      "description": "One of my makeup staples. I use this as foundation, particularly because I have very oily skin.",
+      "variation": "Tinted",
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/danessa-myricks-blurring-balm-powder-tinted/main.jpg",
+          "alt": "Danessa Myricks Beauty Yummy Skin Blurring Balm Powder",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/danessa-myricks-beauty-yummy-skin-blurring-balm-powder-P484039"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/p/DQ-0SuxDXyi/",
+      "tags": [
+        "foundation",
+        "powder",
+        "oily skin",
+        "base",
+        "face"
+      ],
+      "staple": true,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "lululemon-daydrift-bomber",
+      "link": "daydrift-bomber",
+      "status": "published",
+      "name": "Daydrift Bomber Jacket",
+      "brand": "lululemon",
+      "category": "fashion-accessories",
+      "description": null,
+      "variation": "Downtown Tan",
+      "content": "Black Friday haul",
+      "details": [
+        {
+          "label": "Price when I bought it",
+          "value": "$109"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/lululemon-daydrift-bomber/main.jpg",
+          "alt": "lululemon Daydrift Bomber Jacket in Downtown Tan",
+          "label": "Close-up"
+        },
+        {
+          "src": "images/products/lululemon-daydrift-bomber/full.jpg",
+          "alt": "lululemon Daydrift Bomber Jacket in Downtown Tan, full outfit",
+          "label": "Full look"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "lululemon",
+          "url": "https://shop.lululemon.com/p/daydrift-bomber-jacket/w4kljzunt8?color=LW3JOXS-072762"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "jacket",
+        "bomber",
+        "lululemon",
+        "black friday",
+        "haul",
+        "outerwear"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "kingston-jamaica-food-recs",
+      "link": "kingston-food",
+      "status": "published",
+      "name": "Kingston, Jamaica food recs",
+      "brand": null,
+      "category": "food-experiences",
+      "description": "My go-to spots in Kingston, Jamaica.",
+      "variation": null,
+      "content": null,
+      "details": [
+        {
+          "label": "Location",
+          "value": "Kingston, Jamaica"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/kingston-jamaica-food-recs/main.svg",
+          "alt": "Kingston, Jamaica food recs"
+        }
+      ],
+      "links": [],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/p/DSfD0hfjmXL/",
+      "tags": [
+        "kingston",
+        "jamaica",
+        "food",
+        "restaurants",
+        "recommendations",
+        "guide"
+      ],
+      "staple": true,
+      "disclosure": null,
+      "needs": []
+    },
+    {
+      "id": "charlotte-tilbury-airbrush-setting-powder",
+      "link": "ct-setting-powder",
+      "status": "published",
+      "name": "Airbrush Flawless Finish Setting Powder",
+      "brand": "Charlotte Tilbury",
+      "category": "makeup",
+      "description": null,
+      "variation": "Full size, in Tan and Deep",
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/charlotte-tilbury-airbrush-setting-powder/main.jpg",
+          "alt": "Charlotte Tilbury Airbrush Flawless Finish Setting Powder",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/airbrush-flawless-finish-setting-powder-P433526"
+        },
+        {
+          "retailer": "Ulta",
+          "url": "https://www.ulta.com/p/airbrush-flawless-finish-setting-powder-pimprod2043374"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "setting powder",
+        "powder",
+        "face",
+        "pressed powder",
+        "tan",
+        "deep"
+      ],
+      "staple": true,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "olaplex-no-7",
+      "link": "olaplex-7",
+      "status": "published",
+      "name": "No. 7 Bonding Oil",
+      "brand": "Olaplex",
+      "category": "hair-wigs",
+      "description": null,
+      "variation": null,
+      "content": "Black Friday haul",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/olaplex-no-7/main.jpg",
+          "alt": "Olaplex No. 7 Bonding Oil",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/dp/B07VR1NDSQ"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "olaplex",
+        "hair oil",
+        "bonding oil",
+        "black friday",
+        "haul"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "danessa-myricks-blurring-balm-flushed",
+      "link": "balm-flushed",
+      "status": "published",
+      "name": "Yummy Skin Blurring Balm Powder Flushed",
+      "brand": "Danessa Myricks Beauty",
+      "category": "makeup",
+      "description": null,
+      "variation": "Crème Brûlée",
+      "content": null,
+      "details": [
+        {
+          "label": "Type",
+          "value": "Blush"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/danessa-myricks-blurring-balm-flushed/main.jpg",
+          "alt": "Danessa Myricks Beauty Yummy Skin Blurring Balm Powder Flushed in Crème Brûlée",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/danessa-myricks-beauty-yummy-skin-blurring-balm-powder-flushed-P504051"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/reel/DWeuK_fD6v6/",
+      "tags": [
+        "blush",
+        "cheeks",
+        "face"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "glitch-bar-fort-lauderdale",
+      "link": "glitch-bar",
+      "status": "published",
+      "name": "Glitch Bar",
+      "brand": null,
+      "category": "food-experiences",
+      "description": "An arcade bar in Flagler Village where purchasing a drink gives you access to free arcade games.",
+      "variation": null,
+      "content": "Instagram carousel featuring the experience",
+      "details": [
+        {
+          "label": "Location",
+          "value": "Fort Lauderdale, Florida"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/glitch-bar-fort-lauderdale/main.jpg",
+          "alt": "Glitch Bar entrance in Fort Lauderdale"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Glitch Bar",
+          "label": "Website",
+          "url": "https://www.glitchbar.com/"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/p/DemJ1TrnA2C/",
+      "tags": [
+        "arcade bar",
+        "bar",
+        "arcade",
+        "fort lauderdale",
+        "florida",
+        "flagler village",
+        "date night"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "shopLabel": "Find them on",
+      "imageShape": "portrait"
+    },
+    {
+      "id": "tank-air-system-tank",
+      "link": "system-tank",
+      "status": "published",
+      "name": "System Tank",
+      "brand": "Tank Air",
+      "category": "fashion-accessories",
+      "description": null,
+      "variation": "Black and Milk",
+      "content": "Black Friday haul",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/tank-air-system-tank/black.jpg",
+          "alt": "Tank Air System Tank in Black",
+          "label": "Black"
+        },
+        {
+          "src": "images/products/tank-air-system-tank/milk.jpg",
+          "alt": "Tank Air System Tank in Milk",
+          "label": "Milk"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Tank Air",
+          "label": "Black",
+          "url": "https://tankair.com/products/system-tank-black"
+        },
+        {
+          "retailer": "Tank Air",
+          "label": "Milk",
+          "url": "https://tankair.com/products/system-tank-milk"
+        }
+      ],
+      "shopLabel": "Shop it on Tank Air",
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "tank top",
+        "tank air",
+        "top",
+        "black friday",
+        "haul"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "tiktok-shop-mixed-fibre-wig",
+      "link": "mixed-fibre-wig",
+      "status": "published",
+      "name": "Mixed-Fibre Wig",
+      "brand": "Vibes Wig",
+      "category": "hair-wigs",
+      "description": "A blend of synthetic and human hair. Very soft and easy to brush through. Affordable option, although I anticipate it may become tangled over time.",
+      "variation": "1B",
+      "content": "Wig try-on and first impressions",
+      "details": [
+        {
+          "label": "Bought on",
+          "value": "TikTok Shop"
+        },
+        {
+          "label": "Price when I bought it",
+          "value": "About $35"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/tiktok-shop-mixed-fibre-wig/main.jpg",
+          "alt": "Nik wearing the Vibes Wig mixed-fibre wig in 1B"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "TikTok Shop",
+          "url": "https://www.tiktok.com/t/ZT958AX6tqn4n-ptB08/"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/reel/DgDua9hvA9p/",
+      "tags": [
+        "wig",
+        "tiktok shop",
+        "synthetic",
+        "human hair blend",
+        "affordable",
+        "1b",
+        "vibes wig"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "imageShape": "portrait"
+    },
+    {
+      "id": "danessa-myricks-lightwork-viii",
+      "link": "lightwork-viii",
+      "status": "published",
+      "name": "Lightwork VIII Eyeshadow Palette",
+      "brand": "Danessa Myricks Beauty",
+      "category": "makeup",
+      "description": null,
+      "variation": null,
+      "content": "First impressions and palette try-on",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/danessa-myricks-lightwork-viii/main.jpg",
+          "alt": "Danessa Myricks Beauty Lightwork VIII Eyeshadow Palette",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/lightwork-viii-freedom-makeup-palette-magnetic-customizable-stackable-palette-for-eyes-face-P525961"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "eyeshadow",
+        "palette",
+        "eyes",
+        "first impressions"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "tatcha-the-essence",
+      "link": "tatcha-essence",
+      "status": "published",
+      "name": "The Essence Skincare Boosting Treatment",
+      "brand": "Tatcha",
+      "category": "skincare",
+      "description": null,
+      "variation": null,
+      "content": "Black Friday haul",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/tatcha-the-essence/main.jpg",
+          "alt": "Tatcha The Essence bottle"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Tatcha",
+          "url": "https://tatcha.com/products/the-essence-skincare-boosting-treatment?variant=51323255914805"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "tatcha",
+        "essence",
+        "skincare",
+        "black friday",
+        "haul"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "java-and-jam-fort-lauderdale",
+      "link": "java-and-jam",
+      "status": "published",
+      "name": "Java & Jam",
+      "brand": null,
+      "category": "food-experiences",
+      "description": "Breakfast and brunch spot with a couple of non-egg options. The Cuban sandwich with crispy fries and the banana bread matcha were the highlights.",
+      "variation": null,
+      "content": null,
+      "details": [
+        {
+          "label": "Location",
+          "value": "Fort Lauderdale, Florida"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/java-and-jam-fort-lauderdale/main.jpg",
+          "alt": "Inside Java & Jam in Fort Lauderdale"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Java & Jam",
+          "label": "Website",
+          "url": "https://java-jam.com/"
+        }
+      ],
+      "shopLabel": "Find them on",
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/p/DecBLEOnOfA/",
+      "tags": [
+        "fort lauderdale",
+        "florida",
+        "java and jam",
+        "breakfast",
+        "brunch",
+        "cuban sandwich",
+        "matcha",
+        "banana bread"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "imageShape": "portrait"
+    },
+    {
+      "id": "estee-lauder-double-wear",
+      "link": "double-wear",
+      "status": "published",
+      "name": "Double Wear Stay-in-Place Lightweight Matte Foundation",
+      "brand": "Estée Lauder",
+      "category": "makeup",
+      "description": null,
+      "variation": null,
+      "content": "Foundation wear test",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/estee-lauder-double-wear/main.jpg",
+          "alt": "Estée Lauder Double Wear Stay-in-Place Lightweight Matte Foundation (shade shown is just an example)",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/double-wear-stay-in-place-lightweight-matte-foundation-with-36-hour-wear-P520286"
+        },
+        {
+          "retailer": "Ulta",
+          "url": "https://www.ulta.com/p/double-wear-stay-in-place-lightweight-matte-foundation-pimprod2057355"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "foundation",
+        "wear test",
+        "estee lauder",
+        "face",
+        "lightweight",
+        "matte"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "skims-wireless-form-push-up-plunge-bra",
+      "link": "skims-plunge-bra",
+      "status": "published",
+      "name": "Wireless Form Push-Up Plunge Bra",
+      "brand": "SKIMS",
+      "category": "fashion-accessories",
+      "description": null,
+      "variation": "Cocoa",
+      "content": "Black Friday haul",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/skims-wireless-form-push-up-plunge-bra/main.jpg",
+          "alt": "SKIMS Wireless Form Push-Up Plunge Bra in Cocoa",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "SKIMS",
+          "url": "https://skims.com/products/wireless-form-push-up-plunge-bra-cocoa"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "bra",
+        "skims",
+        "push-up",
+        "plunge",
+        "wireless",
+        "black friday",
+        "haul"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "beis-cosmetic-case",
+      "link": "beis-case",
+      "status": "published",
+      "name": "The Cosmetic Case",
+      "brand": "BÉIS",
+      "category": "fashion-accessories",
+      "description": "A really convenient makeup bag. I've travelled with it multiple times, love the separate brush compartment, and the Maple colour is gorgeous.",
+      "variation": "Maple",
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/beis-cosmetic-case/main.jpg",
+          "alt": "BÉIS The Cosmetic Case in Maple",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "BÉIS",
+          "url": "https://beistravel.com/products/beis-cosmetic-case-brown"
+        }
+      ],
+      "instagram": "https://www.instagram.com/p/DQ5FsaWDzOI/",
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/reel/DaxkMzKJ5IX/",
+      "tags": [
+        "beis",
+        "cosmetic case",
+        "makeup bag",
+        "travel",
+        "organiser",
+        "organizer"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": []
+    },
+    {
+      "id": "ivy-23-jamaica",
+      "link": "ivy23",
+      "status": "published",
+      "name": "Ivy23",
+      "brand": null,
+      "category": "food-experiences",
+      "description": "Really liked it. Good food, a lovely vibe and great service. I've been back a few times since.",
+      "variation": null,
+      "content": "Restaurant reel",
+      "details": [
+        {
+          "label": "Location",
+          "value": "Kingston, Jamaica"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/ivy-23-jamaica/main.jpg",
+          "alt": "The bar at Ivy23 in Kingston, Jamaica"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Ivy23",
+          "label": "Website",
+          "url": "https://ivy23.com/"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/reel/DWnV3CQDa4p/",
+      "tags": [
+        "restaurant",
+        "jamaica",
+        "food",
+        "dining",
+        "kingston",
+        "ivy 23"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "shopLabel": "Find them on",
+      "imageShape": "portrait"
+    },
+    {
+      "id": "olaplex-no-6",
+      "link": "olaplex-6",
+      "status": "published",
+      "name": "No. 6 Bond Smoother",
+      "brand": "Olaplex",
+      "category": "hair-wigs",
+      "description": null,
+      "variation": null,
+      "content": "Black Friday haul",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/olaplex-no-6/main.jpg",
+          "alt": "Olaplex No. 6 Bond Smoother",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/dp/B07PW4MTHV"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "olaplex",
+        "leave-in",
+        "styling cream",
+        "black friday",
+        "haul"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "charlotte-tilbury-airbrush-setting-spray",
+      "link": "ct-setting-spray",
+      "status": "published",
+      "name": "Airbrush Flawless Setting Spray",
+      "brand": "Charlotte Tilbury",
+      "category": "makeup",
+      "description": null,
+      "variation": "Original, full size",
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/charlotte-tilbury-airbrush-setting-spray/main.jpg",
+          "alt": "Charlotte Tilbury Airbrush Flawless Setting Spray",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/charlotte-tilbury-airbrush-flawless-setting-spray-P461147"
+        },
+        {
+          "retailer": "Ulta",
+          "url": "https://www.ulta.com/p/airbrush-flawless-setting-spray-pimprod2043342"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "setting spray",
+        "face"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "danessa-myricks-blurring-balm-powder-universal",
+      "link": "balm-universal",
+      "status": "published",
+      "name": "Yummy Skin Blurring Balm Powder",
+      "brand": "Danessa Myricks Beauty",
+      "category": "makeup",
+      "description": null,
+      "variation": "Universal (untinted)",
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/danessa-myricks-blurring-balm-powder-universal/main.jpg",
+          "alt": "Danessa Myricks Beauty Yummy Skin Blurring Balm Powder",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/danessa-myricks-beauty-yummy-skin-blurring-balm-powder-universal-P514793"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/p/DQ-0SuxDXyi/",
+      "tags": [
+        "powder",
+        "untinted",
+        "face"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "tatcha-indigo-overnight-repair",
+      "link": "tatcha-indigo",
+      "status": "published",
+      "name": "Indigo Overnight Repair",
+      "brand": "Tatcha",
+      "category": "skincare",
+      "description": null,
+      "variation": null,
+      "content": "Black Friday haul",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/tatcha-indigo-overnight-repair/main.jpg",
+          "alt": "Tatcha Indigo Overnight Repair jar"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Tatcha",
+          "url": "https://tatcha.com/products/indigo-overnight-repair-serum"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "tatcha",
+        "indigo",
+        "overnight",
+        "night cream",
+        "skincare",
+        "black friday",
+        "haul"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "new-kingston-lunch-spots",
+      "link": "new-kingston-lunch",
+      "status": "published",
+      "name": "New Kingston lunch spots",
+      "brand": null,
+      "category": "food-experiences",
+      "description": "The places I went to all the time when I worked in New Kingston.",
+      "variation": null,
+      "content": null,
+      "details": [
+        {
+          "label": "Location",
+          "value": "New Kingston, Jamaica"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/new-kingston-lunch-spots/main.svg",
+          "alt": "New Kingston lunch spots"
+        }
+      ],
+      "links": [],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/reel/DcCcfQMuqCk/",
+      "tags": [
+        "new kingston",
+        "kingston",
+        "jamaica",
+        "lunch",
+        "food",
+        "restaurants",
+        "guide"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": []
+    },
+    {
+      "id": "danessa-myricks-blurring-balm-setting-spray",
+      "link": "balm-setting-spray",
+      "status": "published",
+      "name": "Yummy Skin Liquid Blurring Balm Mattifying Setting Spray",
+      "brand": "Danessa Myricks Beauty",
+      "category": "makeup",
+      "description": "Mattifying setting spray.",
+      "variation": null,
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/danessa-myricks-blurring-balm-setting-spray/main.jpg",
+          "alt": "Danessa Myricks Beauty Yummy Skin Liquid Blurring Balm Mattifying Setting Spray",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/yummy-skin-liquid-blurring-balm-mattifying-setting-spray-P516894"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": "https://www.instagram.com/p/DQ-0SuxDXyi/",
+      "tags": [
+        "setting spray",
+        "matte",
+        "oily skin",
+        "face"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "rosemary-mint-scalp-oil",
+      "link": "scalp-oil",
+      "status": "published",
+      "name": "Extra Strength Refreshing Scalp + Rosemary Mint Scalp Treatment",
+      "brand": "OGX",
+      "category": "hair-wigs",
+      "description": null,
+      "variation": null,
+      "content": "Black Friday haul",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/rosemary-mint-scalp-oil/main.jpg",
+          "alt": "OGX Extra Strength Refreshing Scalp + Rosemary Mint Scalp Treatment",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/dp/B0D6XN3DKW"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "scalp oil",
+        "rosemary",
+        "mint",
+        "hair growth",
+        "black friday",
+        "haul",
+        "ogx"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "anker-nano-power-bank",
+      "link": "anker-power-bank",
+      "status": "published",
+      "name": "Nano Power Bank with Built-In Retractable USB-C Cable",
+      "brand": "Anker",
+      "category": "tech-gadgets",
+      "description": "A really handy portable charger with a built-in retractable USB-C cable, so there's no need to carry a separate charging cable.",
+      "variation": null,
+      "content": null,
+      "details": [
+        {
+          "label": "Capacity",
+          "value": "10,000mAh"
+        },
+        {
+          "label": "Output",
+          "value": "45W"
+        },
+        {
+          "label": "Model",
+          "value": "A1638"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/anker-nano-power-bank/main.jpg",
+          "alt": "Anker Nano Power Bank with Built-In Retractable USB-C Cable",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/dp/B0DGKWTQQC"
+        },
+        {
+          "retailer": "Anker",
+          "url": "https://www.anker.com/products/a1638-10k-45w-power-bank"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "power bank",
+        "portable charger",
+        "usb-c",
+        "travel",
+        "charger"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "ulanzi-magsafe-selfie-light",
+      "link": "selfie-light",
+      "status": "published",
+      "name": "GL01 GlowUp Magnetic Selfie Light",
+      "brand": "Ulanzi",
+      "category": "tech-gadgets",
+      "description": "A compact magnetic selfie light for better video lighting.",
+      "variation": "Sakura Pink",
+      "content": "Selfie light review",
+      "details": [
+        {
+          "label": "Price when I bought it",
+          "value": "About $25"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/ulanzi-magsafe-selfie-light/main.jpg",
+          "alt": "Ulanzi GL01 GlowUp selfie light in pink",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/dp/B0FRFVDVW1"
+        },
+        {
+          "retailer": "Ulanzi",
+          "url": "https://www.ulanzi.com/products/ulanzi-gl01-glowup-fill-light"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "selfie light",
+        "ring light",
+        "magsafe",
+        "lighting",
+        "filming",
+        "content creation",
+        "gl01",
+        "glowup",
+        "pink"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links go to the pink GL01 you have"
+      ]
+    },
+    {
+      "id": "tatcha-matcha-foam-cleanse",
+      "link": "tatcha-matcha-cleanser",
+      "status": "published",
+      "name": "The Matcha Foam Cleanse",
+      "brand": "Tatcha",
+      "category": "skincare",
+      "description": null,
+      "variation": null,
+      "content": "Black Friday haul",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/tatcha-matcha-foam-cleanse/main.jpg",
+          "alt": "Tatcha The Matcha Foam Cleanse tube"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Tatcha",
+          "url": "https://tatcha.com/products/the-matcha-foam-cleanse"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "tatcha",
+        "matcha",
+        "cleanser",
+        "face wash",
+        "skincare",
+        "black friday",
+        "haul"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "tory-burch-small-romy-suede",
+      "link": "tory-burch-romy",
+      "status": "published",
+      "name": "Small Romy Suede Shoulder Bag",
+      "brand": "Tory Burch",
+      "category": "fashion-accessories",
+      "description": null,
+      "variation": "Dark Cocoa",
+      "content": "Bag unboxing",
+      "details": [
+        {
+          "label": "Material",
+          "value": "Brown suede with croc-embossed leather detailing"
+        },
+        {
+          "label": "Style number",
+          "value": "185819"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/products/tory-burch-small-romy-suede/main.jpg",
+          "alt": "Tory Burch Small Romy suede shoulder bag in Dark Cocoa, strap detail"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Tory Burch",
+          "url": "https://www.toryburch.com/en-us/handbags/shoulder-bags/small-romy-suede-shoulder-bag/185819.html"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "bag",
+        "handbag",
+        "shoulder bag",
+        "suede",
+        "unboxing"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "imageShape": "portrait"
+    },
+    {
+      "id": "tatcha-water-cream",
+      "link": "water-cream",
+      "status": "published",
+      "name": "The Water Cream",
+      "brand": "Tatcha",
+      "category": "skincare",
+      "description": null,
+      "variation": null,
+      "content": "Moisturiser comparison and first impressions",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/tatcha-water-cream/main.jpg",
+          "alt": "Tatcha The Water Cream",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/the-water-cream-P418218"
+        },
+        {
+          "retailer": "Ulta",
+          "url": "https://www.ulta.com/p/water-cream-oil-free-pore-minimizing-moisturizer-pimprod2049088"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "moisturiser",
+        "moisturizer",
+        "first impressions"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "skims-fits-everybody-t-shirt-bra",
+      "link": "skims-t-shirt-bra",
+      "status": "published",
+      "name": "Fits Everybody T-Shirt Bra",
+      "brand": "SKIMS",
+      "category": "fashion-accessories",
+      "description": null,
+      "variation": "Onyx",
+      "content": "Mentioned in my Black Friday haul video",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/skims-fits-everybody-t-shirt-bra/main.jpg",
+          "alt": "SKIMS Fits Everybody T-Shirt Bra in Onyx"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "SKIMS",
+          "url": "https://skims.com/products/fits-everybody-t-shirt-bra-onyx"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "bra",
+        "skims",
+        "t-shirt bra",
+        "underwear",
+        "fits everybody"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [],
+      "collections": [
+        "black-friday-haul"
+      ]
+    },
+    {
+      "id": "tatcha-dewy-milk",
+      "link": "dewy-milk",
+      "status": "published",
+      "name": "The Dewy Milk Moisturizer",
+      "brand": "Tatcha",
+      "category": "skincare",
+      "description": null,
+      "variation": null,
+      "content": "Moisturiser comparison and first impressions",
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/tatcha-dewy-milk/main.jpg",
+          "alt": "Tatcha The Dewy Milk Moisturizer",
+          "credit": "Official product photo",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Sephora",
+          "url": "https://www.sephora.com/product/tatcha-dewy-milk-moisturizer-P516940"
+        },
+        {
+          "retailer": "Ulta",
+          "url": "https://www.ulta.com/p/dewy-milk-moisturizer-pimprod2051809"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "moisturiser",
+        "moisturizer",
+        "first impressions"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": [
+        "Check the shop links I found go to the version you used"
+      ]
+    },
+    {
+      "id": "oral-b-io-series-5",
+      "link": "oral-b-io5",
+      "status": "published",
+      "name": "iO Series 5 Electric Toothbrush",
+      "brand": "Oral-B",
+      "category": "beauty-personal-care",
+      "description": null,
+      "variation": "Black",
+      "content": null,
+      "details": [],
+      "images": [
+        {
+          "src": "images/products/oral-b-io-series-5/main.jpg",
+          "alt": "Oral-B iO Series 5 Customizable Clean electric toothbrush in black",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/dp/B0B5YPHMW8"
+        }
+      ],
+      "instagram": null,
+      "tiktok": null,
+      "whatsapp": null,
+      "reviewUrl": null,
+      "tags": [
+        "toothbrush",
+        "electric toothbrush",
+        "oral care",
+        "io5"
+      ],
+      "staple": false,
+      "disclosure": null,
+      "needs": []
+    }
+  ]
+}
